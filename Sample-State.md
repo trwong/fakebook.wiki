@@ -1,15 +1,26 @@
 # Sample State
 {
-  entities: { . 
-    users: { . 
+
+  entities: {
+
+    users: {
+
       1: {
+
         id: 1,
+
         first_name: "Taylor",
+
         last_name: "Wong",
+
         email: "trwong@email.com",
+
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+
         friends: [2, 4, 7, 12],
+
         posts: [1, 6, 12, 43, 73],
+
       },
       2: {
         id: 2,
