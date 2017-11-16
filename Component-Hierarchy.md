@@ -1,22 +1,22 @@
-React Component Hierarchy
+# React Component Hierarchy
 
-General
+## General
  App
   NavBar
   Main Page
 
 
 
-# Session Form
+## Session Form
  Session Form Container
   Session Form
 
-Dashboard
+## Dashboard
  News Feed Container
   Post Form
   News Feed Item 
 
-Wall
+## Wall
  Wall Container
    Profile Container
    Comment Container
