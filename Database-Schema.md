@@ -1,3 +1,6 @@
+questions:
+* Should posts and comments be combined into one table and add another column to denote post/comment
+
 # Database Schema
 ## Users
 | column name     | data type | details                   |
