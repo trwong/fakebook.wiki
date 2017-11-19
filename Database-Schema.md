@@ -1,5 +1,6 @@
 questions:
 * Should posts and comments be combined into one table and add another column to denote post/comment
+* Is there a better way to handle the Friends table? Is there an issue joining a table to itself?
 
 # Database Schema
 ## Users
