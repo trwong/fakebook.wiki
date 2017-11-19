@@ -1,19 +1,44 @@
-Profiles
+# MVP List
+Fakebook, a Facebook clone, is a social media application that allows users to publicly share messages and pictures within their network of friends.
 
-Friending
+## 1. New Account Registration, Login, and Guest/Demo Login
 
-Comments/posting on each others’ walls
+## 2. A Production README
 
-News Feed
+## 3. Hosting on Heroku
 
-Bonus: Notifications (Tommy Pickles commented on your wall)
+## 4. Profiles
+* Users have a personal profile page that displays posts they have made and posts on their profile.
+* Adequate Styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate feature
 
-Bonus: Likes
+## 5. Friending
+* Users are able to 'friend' other users to allow their posts to be displayed on their news feed and  comments/posting on each others' walls
+* Adequate Styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate feature
 
-Bonus: Comments on a comment
+## 6. Comments/posting on each others’ walls
+* Users can create and edit posts and comments on their friends' walls
+* Adequate Styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate feature
 
-Bonus: Search
+## 7. News Feed
+* Users can view an aggregated page of all the posts and comments from their friends
+* Adequate Styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate feature
 
-Bonus: Messaging
+## Bonus: Notifications (John Doe commented on your wall)
 
-Bonus: Pictures/albums
+## Bonus: Likes
+
+## Bonus: Comments on a Comment
+
+## Bonus: Search
+
+## Bonus: Messaging
+
+## Bonus: Pictures/Albums
