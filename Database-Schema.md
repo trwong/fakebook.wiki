@@ -21,6 +21,6 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * `author_id` references `users` who created the post
-* recipient_id references users who wall the post was written on
+* `recipient_id` references `users` who wall the post was written on
 ## Comments
 ## Friends
