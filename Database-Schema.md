@@ -11,6 +11,7 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
 ## Posts
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -22,6 +23,7 @@
 | updated_at   | datetime  | not null                       |
 * `author_id` references `users` who created the post
 * `recipient_id` references `users` who wall the post was written on
+
 ## Comments
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -33,4 +35,12 @@
 | updated_at   | datetime  | not null                       |
 * `author_id` references `users` who created the comment
 * `post_id` references `posts` which received the comment
+
 ## Friends
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| requestor_id | integer   | not null, indexed, foreign key |
+| receiver_id  | integer   | not null, indexed, foreign key |
+* `requestor_id` references `users` who sent a friend request
+* `receiver_id` references `users` who received a friend request
