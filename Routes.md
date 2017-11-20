@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `Users`
-* `GET /api/users` - returns the user information for the User Search feature
+* `GET /api/users` - returns the user information for the User Search feature (bonus feature)
 * `POST /api/users` - sign up
 
 ### `Posts`
