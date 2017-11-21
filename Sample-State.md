@@ -41,7 +41,6 @@
         id: 1,
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
         author: 63,
-        parent_type: "comment",
         parent_id: 32,
         likes: 12,
         current_user_likes: false
@@ -50,7 +49,6 @@
         id: 2,
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
         author: 53,
-        parent_type: "post",
         parent_id: 64,
         likes: 19,
         current_user_likes: false
