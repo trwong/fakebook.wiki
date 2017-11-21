@@ -25,16 +25,14 @@
         id: 1,
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
         author: 25,
-        likes: 13,
-        current_user_likes: true,
+        recipient: 92,
         comments: [4, 53, 56, 63, 84]
       },
       2: {
         id: 1,
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
         author: 37,
-        likes: 68,
-        current_user_likes: true,
+        recipient: 108,
         comments: [5, 55, 66, 73, 104]
       }
     }
