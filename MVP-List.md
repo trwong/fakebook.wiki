@@ -26,7 +26,7 @@ Fakebook, a Facebook clone, is a social media application that allows users to p
 * Adequate and appropriate seeds to demonstrate feature
 
 ## 7. News Feed
-* Users can view an aggregated page of all the posts and comments from their friends
+* On the landing page, users can view an aggregated page of all the posts and comments from their friends
 * Adequate Styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate feature
