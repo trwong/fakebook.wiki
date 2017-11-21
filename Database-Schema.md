@@ -1,7 +1,3 @@
-questions:
-* Should posts and comments be combined into one table and add another column to denote post/comment
-* Is there a better way to handle the Friends table? Is there an issue joining a table to itself?
-
 # Database Schema
 ## Users
 | column name     | data type | details                   |
@@ -47,5 +43,7 @@ questions:
 | id           | integer   | not null, primary key          |
 | requestor_id | integer   | not null, indexed, foreign key |
 | receiver_id  | integer   | not null, indexed, foreign key |
+| status       | string    | not null, inclusion            |
 * `requestor_id` references `users` who sent a friend request
 * `receiver_id` references `users` who received a friend request
+* `status` will be validated for inclusion on `nil`, `pending`, `accepted`, `denied`
