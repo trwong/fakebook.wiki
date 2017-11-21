@@ -5,6 +5,7 @@
 ### `Users`
 * `GET /api/users` - returns the user information for the User Search feature (bonus feature)
 * `POST /api/users` - sign up
+* `GET /api/users/:id` - returns a user
 
 ### `Posts`
 * `GET /api/posts` - returns relevant posts (filtered by data / params)
@@ -20,12 +21,8 @@
 * `PATCH /api/posts/:id/comments/:id` - edits a post
 * `DELETE /api/posts/:id/comments/:id` - delete post
 
-### `Likes`
-* `POST /api/likes` - like a post or comment
-* `DELETE /api/likes` - unlike a post or comment
-
 ## Front End Routes
-* `/login`
+* `/login` - Landing Page for log in and sign up
 * `/feed` - News feed, home page
 * `/feed/new` - Create new post
 * `/feed/:postId` - View individual post
