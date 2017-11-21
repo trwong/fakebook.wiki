@@ -19,6 +19,7 @@
    * News Feed Index
       * News Feed Index Item
          * News Feed Comments Index
+            * News Feed Comments Index Item
          * News Feed Comment Form
 
 ## Wall
