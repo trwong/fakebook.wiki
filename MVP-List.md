@@ -20,7 +20,7 @@ Fakebook, a Facebook clone, is a social media application that allows users to p
 * Adequate and appropriate seeds to demonstrate feature
 
 ## 6. Comments/posting on each others’ walls
-* Users can create and edit posts and comments on their friends' walls
+* Users can create and edit posts and comments on their friends' walls or their own wall.
 * Adequate Styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate feature
