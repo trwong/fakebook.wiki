@@ -1,5 +1,5 @@
 # MVP List
-Fakebook, a Facebook clone, is a social media application that allows users to publicly share messages and pictures within their network of friends.
+Fakebook, a Facebook clone, is a social media application that allows users to publicly share messages within their network of friends.
 
 ## 1. New Account Registration, Login, and Guest/Demo Login
 
