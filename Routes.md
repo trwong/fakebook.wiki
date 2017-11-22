@@ -22,7 +22,7 @@
 * `DELETE /api/posts/:id/comments/:id` - delete post
 
 ## Front End Routes
-* `/login` - Landing Page for log in and sign up
+* `/home` - Landing Page for log in and sign up
 * `/feed` - News feed, home page
 * `/feed/new` - Create new post
 * `/feed/:postId` - View individual post
