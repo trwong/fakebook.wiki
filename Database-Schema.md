@@ -9,6 +9,7 @@
 | profile_img_url | string    |                           |
 | cover_img_url   | string    |                           |
 | birthday        | date      | not null                  |
+| gender          | string    | not null, inclusion       |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
