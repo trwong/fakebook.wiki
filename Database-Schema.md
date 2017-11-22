@@ -8,6 +8,7 @@
 | email           | string    | not null, indexed, unique |
 | profile_img_url | string    |                           |
 | cover_img_url   | string    |                           |
+| birthday        | date      | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
