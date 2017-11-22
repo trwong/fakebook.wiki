@@ -24,12 +24,16 @@
 
 ## Wall
  * Wall Container
-   * Pictures Container
-      * Cover Picture
-      * Profile Picture
-   * Profile Container
-     * Post Form
-     * Post Index
-         * Post Index Item
-            * Post Comments Index
-            * Post Comment Form
+   * Wall Component
+      * Pictures Container
+         * Pictures Component
+            * Cover Picture
+            * Profile Picture
+         * Profile Container
+            * Profile Component
+              * Post Form
+              * Post Index Container
+                 * Post Index Component
+                    * Post Index Item
+                       * Post Comments Index
+                       * Post Comment Form
