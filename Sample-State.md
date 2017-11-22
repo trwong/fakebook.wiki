@@ -60,6 +60,7 @@
   },
   errors: {
     login: ["Incorrect username or password"],
+    signup: ["Incorrect sign up information"],
     postForm: ["Post body cannot be blank"],
     commentForm: ["Comment body cannot be blank"]
   },
